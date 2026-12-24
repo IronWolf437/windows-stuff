@@ -1,5 +1,5 @@
+### **To Activate windows or word:**
 
-
-shell```
+```shell
 irm https://get.activated.win | iex
 ```
